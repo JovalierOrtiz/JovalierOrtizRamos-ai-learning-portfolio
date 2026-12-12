@@ -227,8 +227,22 @@ main > section {
 
 .masthead-photo {
   flex: none;
-  width: 7.5rem;
+  width: 10rem;
   height: auto;
+}
+
+/* Wide screens: the portrait fills the free corner beside the text column. */
+@media (min-width: 72rem) {
+  .masthead {
+    position: relative;
+  }
+
+  .masthead-photo {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 14rem;
+  }
 }
 
 .masthead-course {
@@ -537,7 +551,7 @@ pre code {
   }
 
   .masthead-photo {
-    width: 5.5rem;
+    width: 6.5rem;
   }
 
   .project-header {
