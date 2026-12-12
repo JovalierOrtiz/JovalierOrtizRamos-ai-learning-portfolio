@@ -227,7 +227,7 @@ main > section {
 
 .masthead-photo {
   flex: none;
-  width: 10rem;
+  width: 7.5rem;
   height: auto;
 }
 
@@ -533,12 +533,11 @@ pre code {
 
 @media (max-width: 40rem) {
   .masthead {
-    flex-direction: column-reverse;
-    gap: 1.5rem;
+    gap: 1rem;
   }
 
   .masthead-photo {
-    width: 7.5rem;
+    width: 5.5rem;
   }
 
   .project-header {
