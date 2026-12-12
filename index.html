@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jovalier Ortiz Ramos | AI Learning Portfolio</title>
+  <meta name="description" content="Academic learning portfolio of Jovalier Ortiz Ramos for ICOM5015 – Artificial Intelligence, University of Puerto Rico, Mayagüez Campus.">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <div class="layout">
+    <div class="sidebar">
+      <div class="sidebar-bar">
+        <a class="site-title" href="#top">AI Learning Portfolio</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      </div>
+      <nav id="site-nav" class="site-nav" aria-label="Portfolio sections">
+        <ul>
+          <li><a href="#about">About Me</a></li>
+          <li><a href="#journey">My Learning Journey</a></li>
+          <li>
+            <a href="#projects">Selected Technical Projects</a>
+            <ul>
+              <li><a href="#project-performance"><span class="nav-chapter">Chapter 2</span> Is Python Really Slow?</a></li>
+              <li><a href="#project-search"><span class="nav-chapter">Chapter 3</span> Classical Search</a></li>
+              <li><a href="#project-optimization"><span class="nav-chapter">Chapter 4</span> Local Search and Optimization</a></li>
+              <li><a href="#project-dominoes"><span class="nav-chapter">Chapter 5</span> Adversarial AI in Games</a></li>
+              <li><a href="#project-constraints"><span class="nav-chapter">Chapter 6</span> Constraint Satisfaction</a></li>
+            </ul>
+          </li>
+          <li>
+            <a href="#critical-thinking">Critical Thinking and Communication</a>
+            <ul>
+              <li><a href="#forum-contributions">Forum Contributions</a></li>
+              <li><a href="#essays">Essays</a></li>
+              <li><a href="#technical-presentation">Technical Presentation</a></li>
+            </ul>
+          </li>
+          <li><a href="#gen-ai">Learning with Generative AI</a></li>
+          <li><a href="#lessons">Lessons Learned</a></li>
+          <li><a href="#outlook">Professional Outlook</a></li>
+          <li><a href="#abet">ABET Self-Assessment</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <main id="main" tabindex="-1">
+      <header id="top" class="masthead">
+        <h1>Jovalier Ortiz Ramos</h1>
+        <p class="masthead-course">ICOM5015 – Artificial Intelligence</p>
+        <p class="masthead-detail">University of Puerto Rico, Mayagüez Campus<br>Fall 2026</p>
+      </header>
+
+      <section id="about" aria-labelledby="about-title">
+        <h2 id="about-title">About Me</h2>
+        <p>My name is Jovalier Ortiz Ramos, and I am a senior Computer Engineering student at the University of Puerto Rico, Mayagüez Campus. My interests include software development, embedded systems, and artificial intelligence.</p>
+        <p>I enrolled in this course to gain a deeper understanding of AI systems from a design perspective. My goals for this course were to establish a foundation in intelligent agent design, understand search and reasoning algorithms, and refine my judgment when working with large language models (LLMs) and prompt engineering.</p>
+        <p>This portfolio presents my work, learning experiences, and academic development throughout the Artificial Intelligence course during the Fall 2026 semester.</p>
+      </section>
+
+      <section id="journey" aria-labelledby="journey-title">
+        <h2 id="journey-title">My Learning Journey</h2>
+        <p>Before taking this course, I had already worked with large language models and various AI tools. Although I was familiar with their practical applications, I lacked a deeper understanding of the theoretical and technical foundations behind intelligent systems.</p>
+        <p>The course began by encouraging us to examine the concept of intelligence itself. Initially, I understood intelligence primarily as the ability to apply knowledge, solve problems, and adapt to different situations. Through forum discussions and scientific literature, I developed a broader understanding of intelligence, including how different abilities interact and how biological, environmental, and educational factors influence their development. This evolution is reflected in my <a href="#forum-contributions">first two forum contributions</a>.</p>
+        <p>Building on these foundations, the course introduced intelligent agents and how they interact with their environments. Studying the characteristics of agents and their environments helped me understand the importance of defining a problem and its objectives before designing an intelligent system.</p>
+        <p>As the semester progressed, we explored different approaches to problem solving, including classical search, local search, adversarial search, and constraint satisfaction. The programming assignments allowed me to connect these theoretical concepts with practical implementations and understand the importance of problem representation, computational efficiency, and decision making under uncertainty.</p>
+        <p>The course also encouraged me to reconsider some of my initial perspectives on artificial intelligence. For example, my <a href="#essay-generative-ai">essay on generative AI as a technological revolution</a> helped me recognize that rapid technological adoption does not necessarily demonstrate positive social impact. This experience strengthened my ability to evaluate evidence and reconsider my conclusions.</p>
+      </section>
+
+      <section id="projects" aria-labelledby="projects-title">
+        <h2 id="projects-title">Selected Technical Projects</h2>
+        <h3 id="group-role">My Role in Group Assignments</h3>
+        <p>Throughout the programming assignments, I served as the leader of Group F, coordinating responsibilities and organizing the development of our projects. My contributions focused on defining how we would approach each problem, evaluating design alternatives, and establishing the direction of our work.</p>
+        <p>I also participated in the implementation, testing, and analysis of our solutions alongside my teammates. During the preparation of our technical reports, I helped organize the content and ensure that our work met the assignment requirements and technical writing standards.</p>
+        <h3 id="programming-assignments">Programming Assignments</h3>
+
+        <article id="project-performance" class="project" data-topic="performance" aria-labelledby="project-performance-title">
+          <header class="project-header">
+            <h4 id="project-performance-title"><span class="project-chapter">Chapter 2<span class="visually-hidden"> —</span></span> Is Python Really Slow?</h4>
+            <svg class="project-mark" viewBox="0 0 120 80" aria-hidden="true" focusable="false">
+              <path d="M12 8v64h100"/>
+              <path d="M12 72C52 70 80 66 108 58"/>
+              <path class="mark-strong" d="M12 72C52 70 78 52 94 12"/>
+              <g class="mark-node"><circle cx="108" cy="58" r="4"/></g>
+              <g class="mark-fill"><circle cx="94" cy="12" r="4"/></g>
+            </svg>
+          </header>
+          <p>This assignment introduced the importance of computational performance when implementing algorithms. Our objective was to investigate whether Python is inherently slow and understand the conditions under which optimized libraries can improve its performance.</p>
+          <p>We compared implementations of vector and matrix multiplication using explicit Python loops and NumPy, considering different input sizes and numerical data types. Before conducting the experiments, we established hypotheses about the expected behavior of both implementations.</p>
+          <p>My main contributions were designing the experiment, organizing the comparisons, and preparing the tables used to present our results.</p>
+          <p>Although NumPy generally demonstrated better performance than pure Python under our experimental conditions, some results contradicted our initial hypotheses. In particular, its performance advantage did not increase consistently with vector size.</p>
+          <p>This assignment helped me understand how implementation choices, memory allocation, and numerical data types influence computational performance. It also reinforced the importance of validating initial assumptions through experimentation.</p>
+          <figure>
+            <img src="assets/figures/python-runtime.png" width="1082" height="410" loading="lazy" alt="Two line charts of median time per call against problem size, one for element-wise vector multiplication and one for matrix multiplication, each comparing pure Python with NumPy.">
+            <figcaption>Median runtime vs. problem size for pure Python and NumPy (logarithmic axes). Source: Group F technical report, Figure 2.</figcaption>
+          </figure>
+          <p class="evidence">
+            <strong>Supporting evidence:</strong>
+            <a href="evidence/programming/01-python-performance/Python%20Fast%20Or%20Slow%20Report.pdf">Technical Report</a> <span aria-hidden="true">|</span>
+            <a href="https://github.com/JovalierOrtiz/JovalierOrtizRamos-ai-learning-portfolio/blob/main/evidence/programming/01-python-performance/Group%20F%20python%20fast%20or%20slow.ipynb">Jupyter Notebook</a>
+          </p>
+        </article>
+
+        <article id="project-search" class="project" data-topic="search" aria-labelledby="project-search-title">
+          <header class="project-header">
+            <h4 id="project-search-title"><span class="project-chapter">Chapter 3<span class="visually-hidden"> —</span></span> Classical Search</h4>
+            <svg class="project-mark" viewBox="0 0 120 80" aria-hidden="true" focusable="false">
+              <path d="M60 10 32 38M60 10l28 28M32 38 16 68M32 38l16 30M88 38 74 68M88 38l16 30"/>
+              <path class="mark-strong" d="M60 10l28 28-14 30"/>
+              <g class="mark-node"><circle cx="32" cy="38" r="4"/><circle cx="16" cy="68" r="4"/><circle cx="48" cy="68" r="4"/><circle cx="104" cy="68" r="4"/></g>
+              <g class="mark-fill"><circle cx="60" cy="10" r="4"/><circle cx="88" cy="38" r="4"/><circle cx="74" cy="68" r="4"/></g>
+            </svg>
+          </header>
+          <p>In this chapter, we studied uninformed and informed search algorithms, including Breadth First Search, Depth First Search, Uniform Cost Search, Greedy Best First Search, and A*. We examined their differences in completeness, optimality, and computational complexity.</p>
+          <p>Our assignment consisted of solving two problems: finding paths around polygonal obstacles and solving the missionaries and cannibals problem. Both required defining an appropriate state space, identifying valid actions, and establishing the conditions for reaching a goal.</p>
+          <p>I contributed to the design of our approach, the evaluation of different problem representations, and the implementation and analysis of the search strategies.</p>
+          <p>Our results demonstrated how informed search can reduce computational effort while preserving solution optimality under appropriate conditions. We also observed how avoiding repeated states significantly improved search efficiency.</p>
+          <p>Through this assignment, I learned that the effectiveness of a search algorithm depends not only on its characteristics but also on how the problem is represented and how available information is incorporated into the search process.</p>
+          <figure>
+            <img src="assets/figures/search-paths.png" width="851" height="476" loading="lazy" alt="Map of eight polygonal obstacles between a start point S and a goal G, with the paths returned by BFS, DFS, UCS, Greedy and A* drawn around them. UCS and A* return the same path.">
+            <figcaption>Paths found by the five algorithms from S to G. Source: Group F Jupyter notebook.</figcaption>
+          </figure>
+          <p class="evidence">
+            <strong>Supporting evidence:</strong>
+            <a href="https://github.com/JovalierOrtiz/JovalierOrtizRamos-ai-learning-portfolio/blob/main/evidence/programming/02-classical-search/Group%20F%20chapter%203%20search%20%281%29.ipynb">Jupyter Notebook</a>
+          </p>
+        </article>
+
+        <article id="project-optimization" class="project" data-topic="optimization" aria-labelledby="project-optimization-title">
+          <header class="project-header">
+            <h4 id="project-optimization-title"><span class="project-chapter">Chapter 4<span class="visually-hidden"> —</span></span> Local Search and Optimization</h4>
+            <svg class="project-mark" viewBox="0 0 120 80" aria-hidden="true" focusable="false">
+              <path d="M6 72h108"/>
+              <path class="mark-strong" d="M6 64C18 64 22 36 34 36s14 22 24 22S72 12 84 12s16 46 30 46"/>
+              <g class="mark-node"><circle cx="34" cy="36" r="4"/></g>
+              <g class="mark-fill"><circle cx="84" cy="12" r="4"/></g>
+            </svg>
+          </header>
+          <p>This chapter introduced local search and optimization techniques, including hill climbing, random restart, and simulated annealing. Unlike classical search, these approaches focus on improving a current state rather than systematically exploring paths.</p>
+          <p>Our assignment consisted of comparing four local search strategies using the 8-puzzle and 8-queens problems. We designed an experiment that considered different levels of problem difficulty and evaluated both the success rate and computational effort of each algorithm.</p>
+          <p>My contributions included helping define the experimental approach, evaluating how the algorithms would be compared, participating in their implementation, and interpreting the results.</p>
+          <p>Random restart achieved the highest overall success rates under our experimental conditions, while simulated annealing demonstrated advantages in solving particularly difficult instances. However, some methods appeared computationally efficient because they terminated without finding a solution.</p>
+          <p>This assignment helped me understand the limitations of local search and the importance of selecting appropriate evaluation metrics. I learned that computational efficiency must be interpreted alongside the quality and reliability of the results.</p>
+          <figure>
+            <img src="assets/figures/local-search-success.png" width="1149" height="755" loading="lazy" alt="Line chart for the 8-queens problem showing the percentage of solved trials against optimal solution cost for steepest-ascent, first-choice and random-restart hill climbing and simulated annealing.">
+            <figcaption>Percentage of successful trials by minimum queen relocation cost. Source: Group F technical report, Figure 4.</figcaption>
+          </figure>
+          <p class="evidence">
+            <strong>Supporting evidence:</strong>
+            <a href="evidence/programming/03-local-search/Group%20F%20AIMA%20Exercise%204.4%20Local%20Search%20and%20Optimization.pdf">Technical Report</a> <span aria-hidden="true">|</span>
+            <a href="https://github.com/JovalierOrtiz/JovalierOrtizRamos-ai-learning-portfolio/blob/main/evidence/programming/03-local-search/Group%20F%20AIMA_Exercise_4_4.ipynb">Jupyter Notebook</a>
+          </p>
+        </article>
+
+        <article id="project-dominoes" class="project" data-topic="adversarial" aria-labelledby="project-dominoes-title">
+          <header class="project-header">
+            <h4 id="project-dominoes-title"><span class="project-chapter">Chapter 5<span class="visually-hidden"> —</span></span> Adversarial AI in Games</h4>
+            <svg class="project-mark" viewBox="0 0 120 80" aria-hidden="true" focusable="false">
+              <path class="mark-strong" d="M8 24h52v28H8zM60 24h52v28H60z"/>
+              <path d="M34 24v28M86 24v28"/>
+              <g class="mark-fill"><circle cx="21" cy="38" r="2.5"/><circle cx="41" cy="31" r="2.5"/><circle cx="47" cy="38" r="2.5"/><circle cx="53" cy="45" r="2.5"/><circle cx="67" cy="31" r="2.5"/><circle cx="73" cy="38" r="2.5"/><circle cx="79" cy="45" r="2.5"/><circle cx="93" cy="31" r="2.5"/><circle cx="105" cy="31" r="2.5"/><circle cx="93" cy="45" r="2.5"/><circle cx="105" cy="45" r="2.5"/></g>
+            </svg>
+          </header>
+          <p>In this chapter, we studied how intelligent agents make decisions in competitive environments, exploring concepts such as minimax, uncertainty, and decision making under imperfect information.</p>
+          <p>Our assignment consisted of developing and evaluating an AI agent for a game of our choice. We selected four-player team dominoes because it combines competition between teams, cooperation between partners, and incomplete information.</p>
+          <p>During the design process, we evaluated alternatives such as expectiminimax, averaging over clairvoyance, belief state reasoning, and neural networks. We ultimately selected Monte Carlo simulation because it provided a practical approach to estimating the value of decisions without exhaustive search or model training.</p>
+          <p>My contributions included evaluating the available alternatives, helping define the project's scope and agent design, participating in the implementation, and analyzing the experimental results. I also contributed to organizing the technical report and preparing our presentation.</p>
+          <p>Using OpenSpiel, we developed an agent that sampled possible distributions of hidden tiles and simulated games to evaluate legal moves. Our results demonstrated improvements in team performance compared with simpler strategies, although limitations remained in partner coordination and the variability of individual game outcomes.</p>
+          <p>This was the most challenging assignment for me, from selecting a suitable game to interpreting the results. It strengthened my understanding of intelligent agent design and taught me the importance of balancing computational cost, decision quality, and the limitations of a proposed approach.</p>
+          <figure>
+            <img src="assets/figures/dominoes-win-rate.png" width="1199" height="734" loading="lazy" alt="Horizontal bar chart of the first team&#x27;s win rate, with 95% confidence intervals, in four matchups with the Monte Carlo agent and three reference matchups without it.">
+            <figcaption>Win rate of the first team in each matchup. Blue bars include the Monte Carlo agent; gray bars are the reference runs. Source: Group F technical report, Figure 1.</figcaption>
+          </figure>
+          <p class="evidence">
+            <strong>Supporting evidence:</strong>
+            <a href="evidence/programming/04-adversarial-search/Group%20F%20Adversarial%20AI%20in%20Games.pdf">Technical Report</a> <span aria-hidden="true">|</span>
+            <a href="https://github.com/JovalierOrtiz/JovalierOrtizRamos-ai-learning-portfolio/blob/main/evidence/programming/04-adversarial-search/Group%20F%20Adversarial%20AI%20in%20Games.ipynb">Jupyter Notebook</a> <span aria-hidden="true">|</span>
+            <a href="https://youtu.be/-_enSIVKM9Y">Video Presentation</a>
+          </p>
+        </article>
+
+        <article id="project-constraints" class="project" data-topic="constraints" aria-labelledby="project-constraints-title">
+          <header class="project-header">
+            <h4 id="project-constraints-title"><span class="project-chapter">Chapter 6<span class="visually-hidden"> —</span></span> Constraint Satisfaction</h4>
+            <svg class="project-mark" viewBox="0 0 120 80" aria-hidden="true" focusable="false">
+              <path d="M20 40 54 14M20 40l36 26M54 14l2 52M54 14l44 14M56 66l42-38"/>
+              <g class="mark-node"><circle cx="54" cy="14" r="6"/></g>
+              <g class="mark-fill"><circle cx="56" cy="66" r="6"/></g>
+              <g class="mark-tint"><circle cx="20" cy="40" r="6"/><circle cx="98" cy="28" r="6"/></g>
+            </svg>
+          </header>
+          <p>In this chapter, we studied constraint satisfaction problems and how variables, domains, and constraints can be used to represent and solve computational problems. We also explored techniques such as backtracking, forward checking, and Minimum Remaining Values (MRV).</p>
+          <p>Our assignment consisted of solving the Zebra Puzzle and determining which problem representation was more efficient. We implemented two equivalent models, one based on attributes and their positions and another based on houses and their attributes. Both were evaluated using different variable ordering strategies.</p>
+          <p>My contributions included helping define the approach for comparing the two representations, participating in the implementation and verification of our solutions, and analyzing the differences in computational performance.</p>
+          <p>Both representations produced the same unique solution, which we independently verified against the original clues. However, the attribute-based representation required substantially less computational effort. The MRV heuristic also improved search efficiency in both models.</p>
+          <p>This assignment reinforced my understanding of problem formulation and demonstrated how logically equivalent representations can lead to significantly different computational costs. However, our findings were limited to the puzzle and configurations evaluated.</p>
+          <figure>
+            <img src="assets/figures/csp-evaluations.png" width="1440" height="700" loading="lazy" alt="Bar chart on a logarithmic scale of binary predicate evaluations for configurations A1, A2, H1 and H2, comparing fixed ordering with MRV, both with forward checking.">
+            <figcaption>Predicate evaluations required to enumerate every solution (gray: fixed ordering; blue: MRV). Source: Group F technical report, Figure 1.</figcaption>
+          </figure>
+          <p class="evidence">
+            <strong>Supporting evidence:</strong>
+            <a href="evidence/programming/05-constraint-satisfaction/Reporte_CSP_Group_F_.pdf">Technical Report</a> <span aria-hidden="true">|</span>
+            <a href="https://github.com/JovalierOrtiz/JovalierOrtizRamos-ai-learning-portfolio/blob/main/evidence/programming/05-constraint-satisfaction/Chapter_6_CSP_Group_F.ipynb">Jupyter Notebook</a>
+          </p>
+        </article>
+      </section>
+
+      <section id="critical-thinking" aria-labelledby="critical-thinking-title">
+        <h2 id="critical-thinking-title">Critical Thinking and Communication</h2>
+        <h3 id="forum-contributions">Forum Contributions</h3>
+        <article id="forum-personal-definition" class="activity" aria-labelledby="forum-personal-definition-title">
+          <h4 id="forum-personal-definition-title">Personal Definition of Intelligence</h4>
+          <p>In this activity, I shared my personal definition of intelligence, emphasizing the ability to apply knowledge, solve problems, and adapt to different situations. I also recognized that intelligence could manifest through different abilities, including social, musical, and physical skills.</p>
+          <p>This contribution represents my initial understanding of intelligence and served as a starting point for examining more formal definitions and scientific perspectives throughout the course.</p>
+          <p class="evidence">
+            <strong>Supporting evidence:</strong>
+            <a href="evidence/forums/Intelligence%20%28short%29.png">Forum Contribution</a>
+          </p>
+        </article>
+        <article id="forum-what-is-intelligence" class="activity" aria-labelledby="forum-what-is-intelligence-title">
+          <h4 id="forum-what-is-intelligence-title">What Is Intelligence?</h4>
+          <p>In this forum, I revisited my initial definition of intelligence after examining scientific perspectives from Sternberg and Savi et al. Their work introduced different ways of understanding intelligence, including the interaction between cognitive abilities and the development of knowledge and skills.</p>
+          <p>After examining these perspectives, I developed a broader understanding of intelligence that considered learning, adaptation, and the influence of biological, environmental, and educational factors. I also recognized the limitations of using a single measurement to characterize intelligence.</p>
+          <p>This activity strengthened my ability to evaluate scientific literature and incorporate new perspectives into my reasoning.</p>
+          <p class="evidence">
+            <strong>Supporting evidence:</strong>
+            <a href="evidence/forums/What%20is%20intelligence%20%28plus%29.png">Forum Contribution</a>
+          </p>
+        </article>
+        <article id="forum-peas" class="activity" aria-labelledby="forum-peas-title">
+          <h4 id="forum-peas-title">PEAS for Agents</h4>
+          <p>For this activity, I applied the PEAS framework to the conceptual design of an autonomous fleet of robotic coffee harvesters.</p>
+          <p>The proposed system considered harvesting efficiency, fruit quality, energy consumption, and operational safety. I identified the characteristics of its operating environment and the sensors and actuators required for navigation, perception, and harvesting.</p>
+          <p>This exercise helped me understand that intelligent agent design begins with defining the objectives and operating conditions of a system. Selecting an algorithm is only one part of the design process.</p>
+          <p class="evidence">
+            <strong>Supporting evidence:</strong>
+            <a href="evidence/forums/Peas%20for%20agents.png">Forum Contribution</a>
+          </p>
+        </article>
+        <h3 id="essays">Essays</h3>
+        <article id="essay-generative-ai" class="activity" aria-labelledby="essay-generative-ai-title">
+          <h4 id="essay-generative-ai-title">Is Generative AI a New Technological Revolution?</h4>
+          <p>In this individual essay, I examined whether generative AI could be considered a technological revolution from the perspective of access to knowledge. Using historical analysis from Max Roser and findings from the Stanford AI Index, I compared generative AI with previous technological developments, particularly the Internet.</p>
+          <p>Initially, I considered generative AI a technological revolution. However, after reviewing the assigned literature and considering opposing arguments, I recognized that rapid adoption does not necessarily demonstrate positive social impact.</p>
+          <p>I concluded that generative AI has the potential to become a technological revolution, although additional evidence is needed to understand its long-term consequences.</p>
+          <p>This activity strengthened my ability to develop arguments, distinguish evidence from interpretation, and reconsider my conclusions without disregarding valid aspects of my initial position.</p>
+          <p class="evidence">
+            <strong>Supporting evidence:</strong>
+            <a href="evidence/essays/JovalierOrtizGenAIICOM.pdf">Individual Essay</a>
+          </p>
+        </article>
+        <article id="essay-real-intelligence" class="activity" aria-labelledby="essay-real-intelligence-title">
+          <h4 id="essay-real-intelligence-title">Is Artificial Intelligence Real Intelligence Made by Humans?</h4>
+          <p>In this group essay, we examined whether artificial systems can possess genuine intelligence or merely reproduce behaviors associated with it. To explore this question, we reviewed literature from artificial intelligence, philosophy, and comparative neuroscience.</p>
+          <p>Our team developed arguments supporting and questioning the possibility of genuine artificial intelligence. We concluded that biological origin is not necessarily a requirement for intelligence, although successful performance alone is insufficient to establish understanding or general intelligence.</p>
+          <p>This activity helped me distinguish intelligence from concepts such as consciousness and understanding. It also strengthened my ability to evaluate scientific arguments, consider opposing perspectives, and recognize when the available evidence does not support a definitive conclusion.</p>
+          <p class="evidence">
+            <strong>Supporting evidence:</strong>
+            <a href="evidence/essays/ICOM5015_TeamF_AI_Intelligence_Essay.pdf">Group Essay</a>
+          </p>
+        </article>
+        <h3 id="technical-presentation">Technical Presentation</h3>
+        <article id="presentation-dominoes" class="activity" aria-labelledby="presentation-dominoes-title">
+          <h4 id="presentation-dominoes-title">Monte Carlo Simulation for Team-Based Dominoes</h4>
+          <p>As part of our adversarial AI assignment, our team prepared a technical report and video presentation explaining the development and evaluation of our Monte Carlo dominoes agent.</p>
+          <p>We presented the challenges associated with imperfect information, the reasoning behind our selected approach, and the results obtained from comparing the agent against simpler strategies. We also discussed the limitations of our implementation.</p>
+          <p>This experience helped me improve my ability to communicate complex AI concepts, justify engineering decisions, and explain experimental findings in a clear and accessible manner.</p>
+          <p class="evidence">
+            <strong>Supporting evidence:</strong>
+            <a href="evidence/programming/04-adversarial-search/Group%20F%20Adversarial%20AI%20in%20Games.pdf">Technical Report</a> <span aria-hidden="true">|</span>
+            <a href="https://youtu.be/-_enSIVKM9Y">Video Presentation</a>
+          </p>
+        </article>
+      </section>
+
+      <section id="gen-ai" aria-labelledby="gen-ai-title">
+        <h2 id="gen-ai-title">Learning with Generative AI</h2>
+        <p>One of the most valuable experiences throughout this course was developing a more effective and responsible approach to using generative AI.</p>
+        <p>The course encouraged me to use AI as a tutor, technical assistant, and partner in critical thinking rather than as a replacement for independent reasoning. Through these interactions, I learned to ask more specific questions, challenge assumptions, and explore alternative approaches to a problem.</p>
+        <p>In several assignments, AI introduced perspectives that I had not initially considered, allowing me to improve my analysis and reconsider some of my hypotheses. However, this process also worked in the opposite direction. By questioning its responses, presenting additional evidence, and explaining my own reasoning, I was often able to guide the AI toward more appropriate explanations or solutions.</p>
+        <p>An example of this occurred while writing my <a href="#essay-generative-ai">essay on whether generative AI represents a technological revolution</a>. On October 4, 2026, I used ChatGPT to review my argument and develop a counterargument. It challenged my initial position by questioning whether rapid adoption was sufficient evidence of a technological revolution.</p>
+        <p>After reviewing the assigned literature, I accepted the distinction between adoption and social impact but maintained my argument that generative AI has the potential to become a revolution.</p>
+        <p>These experiences taught me that effective use of AI requires active participation, independent judgment, and verification. Its value comes not only from the answers it provides but also from its ability to encourage deeper analysis and expose weaknesses in our reasoning.</p>
+        <p>Throughout the semester, ChatGPT and Claude also supported conceptual learning, programming, experimental review, and technical writing. Their specific contributions are described in the corresponding assignments. We evaluated our technical work through implementation tests, experimental results, and independent analysis.</p>
+        <h3 id="ai-use-disclosure">Portfolio AI Use Disclosure</h3>
+        <p>On December 12, 2026, ChatGPT (OpenAI, GPT-6.2) was used to assist with organizing the portfolio, drafting and refining reflections based on my experiences, and reviewing compliance with the course requirements. Claude Code (Anthropic) was used to assist with website development, content integration, and formatting.</p>
+      </section>
+
+      <section id="lessons" aria-labelledby="lessons-title">
+        <h2 id="lessons-title">Lessons Learned</h2>
+        <p>One of the most important lessons I learned throughout this course is that solving a computational problem effectively begins with understanding and representing it correctly. The classical search and constraint satisfaction assignments demonstrated how an appropriate problem representation can simplify the search process and reduce computational effort.</p>
+        <p>I also learned the importance of selecting meaningful evaluation criteria. During the local search assignment, we observed that some algorithms appeared computationally efficient because they terminated without finding a solution. This experience taught me that performance metrics must be interpreted within the context of the problem and its objectives.</p>
+        <p>Another valuable lesson was recognizing that experimental results do not always support initial assumptions. In our Python performance assignment, for example, NumPy's performance advantage did not increase consistently with vector size. Additional experiments helped us better understand the factors influencing its performance.</p>
+        <p>The adversarial AI assignment was particularly challenging because of the decisions involved in selecting the game, evaluating alternative techniques, designing the agent, and interpreting the results. Although our Monte Carlo agent improved team performance, limitations remained in its ability to coordinate with its partner and model the behavior of other players.</p>
+        <p>If I were to approach these projects again, I would dedicate more time to evaluating design alternatives, identifying limitations, and defining evaluation criteria before beginning implementation. I would also consider additional experiments to determine whether the results remain consistent under different conditions.</p>
+        <p>Beyond the technical knowledge, these assignments allowed me to strengthen my leadership, teamwork, critical thinking, and technical communication skills.</p>
+      </section>
+
+      <section id="outlook" aria-labelledby="outlook-title">
+        <h2 id="outlook-title">Professional Outlook</h2>
+        <p>This course strengthened my interest in artificial intelligence, particularly in the development and integration of intelligent agents to improve existing processes.</p>
+        <p>Moving forward, I would like to expand my knowledge of agent architectures, large language models, and how these technologies can be integrated with existing software systems. I am particularly interested in exploring how intelligent agents can interact with external tools, automate tasks, and support decision making.</p>
+        <p>One of my goals is to develop an intelligent agent that addresses a practical problem and evaluate its effectiveness using criteria such as accuracy, reliability, and computational efficiency.</p>
+        <p>I plan to continue developing these skills through independent projects, research literature, and technical documentation while applying the engineering principles and critical thinking skills acquired throughout this course.</p>
+      </section>
+
+      <section id="abet" aria-labelledby="abet-title">
+        <h2 id="abet-title">ABET Self-Assessment</h2>
+        <h3 id="co1">CO1 / SO1 — Engineering Problem Solving</h3>
+        <p>Throughout the course, I developed a stronger understanding of how artificial intelligence techniques can be applied to computational problems.</p>
+        <p>The <a href="#project-search">classical search assignment</a> helped me understand how state representation and heuristic information influence search efficiency and solution quality. The <a href="#project-optimization">local search assignment</a> allowed me to examine the trade-off between computational effort and the probability of reaching a solution. In the <a href="#project-constraints">constraint satisfaction assignment</a>, I observed how different representations of the same problem can significantly influence computational performance.</p>
+        <p>These experiences strengthened my ability to formulate computational problems, compare alternative techniques, and evaluate solutions based on experimental evidence. I would like to continue developing these competencies by applying AI techniques to larger and more complex problems.</p>
+        <h3 id="co2">CO2 / SO2 — Engineering Design</h3>
+        <p>The <a href="#forum-peas">PEAS forum</a> introduced me to the process of defining the objectives, environment, sensors, and actuators of an intelligent agent. Designing a conceptual robotic coffee harvesting system allowed me to consider functional requirements, operational safety, and energy consumption.</p>
+        <p>I later applied agent design principles through our <a href="#project-dominoes">Monte Carlo dominoes project</a>. We evaluated alternative AI techniques, considered computational constraints, implemented an agent, and measured its performance against reference strategies.</p>
+        <p>These experiences helped me understand the relationship between design requirements, available resources, and the effectiveness of a proposed solution. The coffee harvesting system remained a conceptual design, while the dominoes agent provided an opportunity to implement and evaluate an actual AI application.</p>
+        <h3 id="co3">CO3 / SO7 — Acquiring and Applying New Knowledge</h3>
+        <p>The <a href="#forum-contributions">intelligence forums</a> and <a href="#essays">essays</a> strengthened my ability to acquire knowledge through scientific literature and incorporate it into my reasoning.</p>
+        <p>Reviewing the perspectives of <a href="#forum-what-is-intelligence">Sternberg and Savi et al.</a> broadened my understanding of intelligence beyond my initial definition. Similarly, reviewing historical and contemporary evidence for my <a href="#essay-generative-ai">generative AI essay</a> encouraged me to reconsider whether rapid adoption was sufficient to characterize a technological revolution.</p>
+        <p>These activities demonstrated the importance of evaluating new information, recognizing the limitations of existing evidence, and revising conclusions when appropriate. I intend to continue applying this approach when learning about emerging AI technologies and research.</p>
+        <h3 id="co4">CO4 / SO3 — Effective Communication</h3>
+        <p>The <a href="#programming-assignments">programming assignments</a> provided opportunities to develop technical writing and communication skills. As the leader of Group F, I helped organize our technical reports and ensure that our objectives, methodology, results, and conclusions were communicated clearly.</p>
+        <p>The <a href="#project-dominoes">Monte Carlo project</a> also provided an opportunity to communicate complex AI concepts through a <a href="#technical-presentation">technical report and video presentation</a>. Explaining our approach required presenting the characteristics of the problem, justifying our design decisions, and communicating the results and limitations of the agent.</p>
+        <p>These activities strengthened my ability to communicate technical information through written and oral formats. They also reinforced the importance of adapting explanations to the audience and supporting technical conclusions with evidence.</p>
+        <p>Although these activities demonstrate my development toward the course outcomes, I recognize the importance of continuing to strengthen these competencies through more advanced projects and practical experiences.</p>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
