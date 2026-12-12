@@ -218,6 +218,19 @@ main > section {
 }
 
 /* Masthead */
+.masthead {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+.masthead-photo {
+  flex: none;
+  width: 10rem;
+  height: auto;
+}
+
 .masthead-course {
   margin: 1.25rem 0 0.25rem;
   font-size: 1.25rem;
@@ -519,6 +532,15 @@ pre code {
 }
 
 @media (max-width: 40rem) {
+  .masthead {
+    flex-direction: column-reverse;
+    gap: 1.5rem;
+  }
+
+  .masthead-photo {
+    width: 7.5rem;
+  }
+
   .project-header {
     flex-direction: column-reverse;
     align-items: flex-start;
