@@ -62,7 +62,7 @@
         <h2 id="about-title">About Me</h2>
         <p>My name is Jovalier Ortiz Ramos, and I am a senior Computer Engineering student at the University of Puerto Rico, Mayagüez Campus. My interests include software development, embedded systems, and artificial intelligence.</p>
         <p>I enrolled in this course to gain a deeper understanding of AI systems from a design perspective. My goals for this course were to establish a foundation in intelligent agent design, understand search and reasoning algorithms, and refine my judgment when working with large language models (LLMs) and prompt engineering.</p>
-        <p>This portfolio presents my work, learning experiences, and academic development throughout the Artificial Intelligence course during the Fall 2026 semester.</p>
+        <p>This portfolio presents my work and learning in the Artificial Intelligence course during the Fall 2026 semester. It is intended for faculty, prospective employers, and graduate programs.</p>
       </section>
 
       <section id="journey" aria-labelledby="journey-title">
@@ -77,13 +77,15 @@
       <section id="projects" aria-labelledby="projects-title">
         <h2 id="projects-title">Selected Technical Projects</h2>
         <h3 id="group-role">My Role in Group Assignments</h3>
-        <p>Throughout the programming assignments, I served as the leader of Group F, coordinating responsibilities and organizing the development of our projects. My contributions focused on defining how we would approach each problem, evaluating design alternatives, and establishing the direction of our work.</p>
-        <p>I also participated in the implementation, testing, and analysis of our solutions alongside my teammates. During the preparation of our technical reports, I helped organize the content and ensure that our work met the assignment requirements and technical writing standards.</p>
+        <p>I took a leading role in Group F across all five programming assignments. For each one, I designed the approach the team would follow, implemented parts of the solution, and gave the final review to the notebooks and reports. The implementation, the reports, and the video presentations were shared with my teammates. Each project below describes the approach and the part I was most directly responsible for.</p>
         <h3 id="programming-assignments">Programming Assignments</h3>
 
         <article id="project-performance" class="project" data-topic="performance" aria-labelledby="project-performance-title">
           <header class="project-header">
-            <h4 id="project-performance-title"><span class="project-chapter">Chapter 2<span class="visually-hidden"> —</span></span> Is Python Really Slow?</h4>
+            <div class="project-heading">
+              <h4 id="project-performance-title"><span class="project-chapter">Chapter 2<span class="visually-hidden"> —</span></span> Is Python Really Slow?</h4>
+              <p class="item-date"><time datetime="2026-10-14">October 14, 2026</time></p>
+            </div>
             <svg class="project-mark" viewBox="0 0 120 80" aria-hidden="true" focusable="false">
               <path d="M12 8v64h100"/>
               <path d="M12 72C52 70 80 66 108 58"/>
@@ -94,8 +96,8 @@
           </header>
           <p>This assignment introduced the importance of computational performance when implementing algorithms. Our objective was to investigate whether Python is inherently slow and understand the conditions under which optimized libraries can improve its performance.</p>
           <p>We compared implementations of vector and matrix multiplication using explicit Python loops and NumPy, considering different input sizes and numerical data types. Before conducting the experiments, we established hypotheses about the expected behavior of both implementations.</p>
-          <p>My main contributions were designing the experiment, organizing the comparisons, and preparing the tables used to present our results.</p>
-          <p>Although NumPy generally demonstrated better performance than pure Python under our experimental conditions, some results contradicted our initial hypotheses. In particular, its performance advantage did not increase consistently with vector size.</p>
+          <p><strong>My contribution.</strong> I designed the experimental plan: predictions recorded before measuring, the vector and matrix sizes and data types to compare, and the median of repeated runs as the reported measure. I also built the result tables.</p>
+          <p>NumPy was faster at every tested size, with speedups from 1.04× (10 elements) up to 2,768×. Some results contradicted our predictions. For matrix multiplication the advantage kept growing with the workload, but for element-wise vector multiplication the speedup peaked at 140× for 10⁴ elements and fell to 21× for 10⁶. An additional experiment that preallocated the output array cut the time at 10⁶ elements to about one quarter, showing that memory allocation explained most of the decline.</p>
           <p>This assignment helped me understand how implementation choices, memory allocation, and numerical data types influence computational performance. It also reinforced the importance of validating initial assumptions through experimentation.</p>
           <figure>
             <img src="assets/figures/python-runtime.png" width="1082" height="410" loading="lazy" alt="Two line charts of median time per call against problem size, one for element-wise vector multiplication and one for matrix multiplication, each comparing pure Python with NumPy.">
@@ -110,7 +112,10 @@
 
         <article id="project-search" class="project" data-topic="search" aria-labelledby="project-search-title">
           <header class="project-header">
-            <h4 id="project-search-title"><span class="project-chapter">Chapter 3<span class="visually-hidden"> —</span></span> Classical Search</h4>
+            <div class="project-heading">
+              <h4 id="project-search-title"><span class="project-chapter">Chapter 3<span class="visually-hidden"> —</span></span> Classical Search</h4>
+              <p class="item-date"><time datetime="2026-11-09">November 9, 2026</time></p>
+            </div>
             <svg class="project-mark" viewBox="0 0 120 80" aria-hidden="true" focusable="false">
               <path d="M60 10 32 38M60 10l28 28M32 38 16 68M32 38l16 30M88 38 74 68M88 38l16 30"/>
               <path class="mark-strong" d="M60 10l28 28-14 30"/>
@@ -120,8 +125,8 @@
           </header>
           <p>In this chapter, we studied uninformed and informed search algorithms, including Breadth First Search, Depth First Search, Uniform Cost Search, Greedy Best First Search, and A*. We examined their differences in completeness, optimality, and computational complexity.</p>
           <p>Our assignment consisted of solving two problems: finding paths around polygonal obstacles and solving the missionaries and cannibals problem. Both required defining an appropriate state space, identifying valid actions, and establishing the conditions for reaching a goal.</p>
-          <p>I contributed to the design of our approach, the evaluation of different problem representations, and the implementation and analysis of the search strategies.</p>
-          <p>Our results demonstrated how informed search can reduce computational effort while preserving solution optimality under appropriate conditions. We also observed how avoiding repeated states significantly improved search efficiency.</p>
+          <p><strong>My contribution.</strong> The approach I proposed was to reduce each problem to a finite state space before searching: a visibility graph for the polygon problem and a three-number state for the river crossing. My direct responsibility was Problem 3.9 parts (a) and (b), where I formulated the missionaries and cannibals problem and evaluated the effect of checking repeated states. This assignment was submitted as a notebook rather than a separate report.</p>
+          <p>For the polygon problem, the visibility graph contains 35 nodes, since shortest paths only bend at obstacle corners. A* used the straight-line distance to the goal as its heuristic, which is admissible because no path can be shorter than a straight segment. UCS and A* both found the optimal path (length 519.31), but A* expanded only 17 nodes compared with 33 for UCS. BFS returned a path with fewer segments that was 20% longer, because it minimizes steps rather than cost. In Problem 3.9, the three-number state gives 16 reachable states and an optimal solution of 11 crossings, and checking for repeated states reduced the work of BFS by a factor of about 900.</p>
           <p>Through this assignment, I learned that the effectiveness of a search algorithm depends not only on its characteristics but also on how the problem is represented and how available information is incorporated into the search process.</p>
           <figure>
             <img src="assets/figures/search-paths.png" width="851" height="476" loading="lazy" alt="Map of eight polygonal obstacles between a start point S and a goal G, with the paths returned by BFS, DFS, UCS, Greedy and A* drawn around them. UCS and A* return the same path.">
@@ -136,7 +141,10 @@
 
         <article id="project-optimization" class="project" data-topic="optimization" aria-labelledby="project-optimization-title">
           <header class="project-header">
-            <h4 id="project-optimization-title"><span class="project-chapter">Chapter 4<span class="visually-hidden"> —</span></span> Local Search and Optimization</h4>
+            <div class="project-heading">
+              <h4 id="project-optimization-title"><span class="project-chapter">Chapter 4<span class="visually-hidden"> —</span></span> Local Search and Optimization</h4>
+              <p class="item-date"><time datetime="2026-11-17">November 17, 2026</time></p>
+            </div>
             <svg class="project-mark" viewBox="0 0 120 80" aria-hidden="true" focusable="false">
               <path d="M6 72h108"/>
               <path class="mark-strong" d="M6 64C18 64 22 36 34 36s14 22 24 22S72 12 84 12s16 46 30 46"/>
@@ -146,8 +154,8 @@
           </header>
           <p>This chapter introduced local search and optimization techniques, including hill climbing, random restart, and simulated annealing. Unlike classical search, these approaches focus on improving a current state rather than systematically exploring paths.</p>
           <p>Our assignment consisted of comparing four local search strategies using the 8-puzzle and 8-queens problems. We designed an experiment that considered different levels of problem difficulty and evaluated both the success rate and computational effort of each algorithm.</p>
-          <p>My contributions included helping define the experimental approach, evaluating how the algorithms would be compared, participating in their implementation, and interpreting the results.</p>
-          <p>Random restart achieved the highest overall success rates under our experimental conditions, while simulated annealing demonstrated advantages in solving particularly difficult instances. However, some methods appeared computationally efficient because they terminated without finding a solution.</p>
+          <p><strong>My contribution.</strong> I designed how the methods would be tested: 250 instances per problem chosen by exact optimal solution cost, three seeded trials per instance, and a limit of 3,000 objective evaluations per trial. This made it possible to compare success rate and search cost on the same instances.</p>
+          <p>Across 6,000 runs (four methods, three seeded trials per instance), random restart achieved the highest success rates: 48.9% on the 8-puzzle and 85.7% on 8-queens. Simulated annealing solved only 16.0% of 8-puzzle trials, yet it was the only method that solved instances 26 to 30 moves from the goal. Single-start hill climbing had the lowest search cost, mostly because it stopped at local maxima without reaching a goal.</p>
           <p>This assignment helped me understand the limitations of local search and the importance of selecting appropriate evaluation metrics. I learned that computational efficiency must be interpreted alongside the quality and reliability of the results.</p>
           <figure>
             <img src="assets/figures/local-search-success.png" width="1149" height="755" loading="lazy" alt="Line chart for the 8-queens problem showing the percentage of solved trials against optimal solution cost for steepest-ascent, first-choice and random-restart hill climbing and simulated annealing.">
@@ -163,7 +171,10 @@
 
         <article id="project-dominoes" class="project" data-topic="adversarial" aria-labelledby="project-dominoes-title">
           <header class="project-header">
-            <h4 id="project-dominoes-title"><span class="project-chapter">Chapter 5<span class="visually-hidden"> —</span></span> Adversarial AI in Games</h4>
+            <div class="project-heading">
+              <h4 id="project-dominoes-title"><span class="project-chapter">Chapter 5<span class="visually-hidden"> —</span></span> Adversarial AI in Games</h4>
+              <p class="item-date"><time datetime="2026-11-20">November 20, 2026</time></p>
+            </div>
             <svg class="project-mark" viewBox="0 0 120 80" aria-hidden="true" focusable="false">
               <path class="mark-strong" d="M8 24h52v28H8zM60 24h52v28H60z"/>
               <path d="M34 24v28M86 24v28"/>
@@ -173,8 +184,16 @@
           <p>In this chapter, we studied how intelligent agents make decisions in competitive environments, exploring concepts such as minimax, uncertainty, and decision making under imperfect information.</p>
           <p>Our assignment consisted of developing and evaluating an AI agent for a game of our choice. We selected four-player team dominoes because it combines competition between teams, cooperation between partners, and incomplete information.</p>
           <p>During the design process, we evaluated alternatives such as expectiminimax, averaging over clairvoyance, belief state reasoning, and neural networks. We ultimately selected Monte Carlo simulation because it provided a practical approach to estimating the value of decisions without exhaustive search or model training.</p>
-          <p>My contributions included evaluating the available alternatives, helping define the project's scope and agent design, participating in the implementation, and analyzing the experimental results. I also contributed to organizing the technical report and preparing our presentation.</p>
-          <p>Using OpenSpiel, we developed an agent that sampled possible distributions of hidden tiles and simulated games to evaluate legal moves. Our results demonstrated improvements in team performance compared with simpler strategies, although limitations remained in partner coordination and the variability of individual game outcomes.</p>
+          <p><strong>My contribution.</strong> I led the choice of technique and the evaluation design: comparing the permitted approaches, selecting Monte Carlo simulation, and testing the agent with identical deals played from both seating positions. I also contributed to the study that set the number of samples per decision.</p>
+          <p>Using OpenSpiel, we developed an agent that samples hidden deals consistent with its observations, plays every legal move on each deal followed by a random rollout, and selects the move with the highest average team reward. Each configuration was played for 400 games. Replacing one baseline agent with the Monte Carlo agent increased team win rate by 13.8 to 16.2 percentage points, and replacing both heuristic agents increased it by 20.2 points.</p>
+          <p><strong>Design requirements.</strong> We defined four requirements for the agent and checked each one:</p>
+          <ul>
+            <li><strong>Fair information use:</strong> the agent must never read hidden hands. Automated tests confirmed that every sampled deal agrees with the public history, including the pips revealed by passes.</li>
+            <li><strong>Bounded computation:</strong> each decision must fit a fixed budget. The agent uses 200 sampled deals per move, about 0.24 seconds per decision.</li>
+            <li><strong>Measurable improvement:</strong> the agent must raise team win rate over baseline strategies. It did in every configuration tested.</li>
+            <li><strong>Fair comparison:</strong> results must not depend on seating. Every matchup was played with identical deals from both seating positions.</li>
+          </ul>
+          <p><strong>Tradeoffs and limitations.</strong> The number of samples per decision sets the balance between decision quality and computation. We compared 50 to 400 samples against a 2,000-sample reference on 60 positions: mean regret fell from 0.69 to 0.34 points while time per decision rose from 0.06 to 0.48 seconds. We chose 200 samples (regret 0.55 points) so the full experiment ran in under one hour on a single core. Two Monte Carlo partners showed no clear benefit from playing together, because each assumes random play from its partner. Weighting sampled deals with a player model and testing against human players remain proposals, not implemented work.</p>
           <p>This was the most challenging assignment for me, from selecting a suitable game to interpreting the results. It strengthened my understanding of intelligent agent design and taught me the importance of balancing computational cost, decision quality, and the limitations of a proposed approach.</p>
           <figure>
             <img src="assets/figures/dominoes-win-rate.png" width="1199" height="734" loading="lazy" alt="Horizontal bar chart of the first team&#x27;s win rate, with 95% confidence intervals, in four matchups with the Monte Carlo agent and three reference matchups without it.">
@@ -190,7 +209,10 @@
 
         <article id="project-constraints" class="project" data-topic="constraints" aria-labelledby="project-constraints-title">
           <header class="project-header">
-            <h4 id="project-constraints-title"><span class="project-chapter">Chapter 6<span class="visually-hidden"> —</span></span> Constraint Satisfaction</h4>
+            <div class="project-heading">
+              <h4 id="project-constraints-title"><span class="project-chapter">Chapter 6<span class="visually-hidden"> —</span></span> Constraint Satisfaction</h4>
+              <p class="item-date"><time datetime="2026-12-11">December 11, 2026</time></p>
+            </div>
             <svg class="project-mark" viewBox="0 0 120 80" aria-hidden="true" focusable="false">
               <path d="M20 40 54 14M20 40l36 26M54 14l2 52M54 14l44 14M56 66l42-38"/>
               <g class="mark-node"><circle cx="54" cy="14" r="6"/></g>
@@ -200,8 +222,8 @@
           </header>
           <p>In this chapter, we studied constraint satisfaction problems and how variables, domains, and constraints can be used to represent and solve computational problems. We also explored techniques such as backtracking, forward checking, and Minimum Remaining Values (MRV).</p>
           <p>Our assignment consisted of solving the Zebra Puzzle and determining which problem representation was more efficient. We implemented two equivalent models, one based on attributes and their positions and another based on houses and their attributes. Both were evaluated using different variable ordering strategies.</p>
-          <p>My contributions included helping define the approach for comparing the two representations, participating in the implementation and verification of our solutions, and analyzing the differences in computational performance.</p>
-          <p>Both representations produced the same unique solution, which we independently verified against the original clues. However, the attribute-based representation required substantially less computational effort. The MRV heuristic also improved search efficiency in both models.</p>
+          <p><strong>My contribution.</strong> I proposed comparing two equivalent representations, each solved with a fixed variable order and with MRV, and contributed to verifying the solution against the 14 clues.</p>
+          <p>All four configurations produced the same unique solution. The attribute model required 62 binary predicates compared with 282 for the house model. With MRV, it visited 75 nodes and evaluated about 1,000 predicates, compared with 212 nodes and 11,047 predicates for the house model. We also found that clue 4 could be read in two ways: the alternative reading still gave a unique solution with the same zebra owner, but placed the zebra in house 4.</p>
           <p>This assignment reinforced my understanding of problem formulation and demonstrated how logically equivalent representations can lead to significantly different computational costs. However, our findings were limited to the puzzle and configurations evaluated.</p>
           <figure>
             <img src="assets/figures/csp-evaluations.png" width="1440" height="700" loading="lazy" alt="Bar chart on a logarithmic scale of binary predicate evaluations for configurations A1, A2, H1 and H2, comparing fixed ordering with MRV, both with forward checking.">
@@ -221,6 +243,7 @@
         <h3 id="forum-contributions">Forum Contributions</h3>
         <article id="forum-personal-definition" class="activity" aria-labelledby="forum-personal-definition-title">
           <h4 id="forum-personal-definition-title">Personal Definition of Intelligence</h4>
+          <p class="item-date"><time datetime="2026-09-03">September 3, 2026</time></p>
           <p>In this activity, I shared my personal definition of intelligence, emphasizing the ability to apply knowledge, solve problems, and adapt to different situations. I also recognized that intelligence could manifest through different abilities, including social, musical, and physical skills.</p>
           <p>This contribution represents my initial understanding of intelligence and served as a starting point for examining more formal definitions and scientific perspectives throughout the course.</p>
           <p class="evidence">
@@ -230,9 +253,10 @@
         </article>
         <article id="forum-what-is-intelligence" class="activity" aria-labelledby="forum-what-is-intelligence-title">
           <h4 id="forum-what-is-intelligence-title">What Is Intelligence?</h4>
+          <p class="item-date"><time datetime="2026-09-11">September 11, 2026</time></p>
           <p>In this forum, I revisited my initial definition of intelligence after examining scientific perspectives from Sternberg and Savi et al. Their work introduced different ways of understanding intelligence, including the interaction between cognitive abilities and the development of knowledge and skills.</p>
           <p>After examining these perspectives, I developed a broader understanding of intelligence that considered learning, adaptation, and the influence of biological, environmental, and educational factors. I also recognized the limitations of using a single measurement to characterize intelligence.</p>
-          <p>This activity strengthened my ability to evaluate scientific literature and incorporate new perspectives into my reasoning.</p>
+          <p>I also questioned both sources. It is unclear whether Sternberg's analytical, creative, and practical abilities can be measured independently; if they overlap, they may describe one general ability expressed in different ways. Savi et al.'s network model explains how skills may support each other, but a correlation between skills does not show that developing one causes another to improve. I therefore treated both as frameworks rather than complete explanations. A question I would investigate next is whether the skill transfer predicted by the network model can be tested experimentally.</p>
           <p class="evidence">
             <strong>Supporting evidence:</strong>
             <a href="evidence/forums/What%20is%20intelligence%20%28plus%29.png">Forum Contribution</a>
@@ -240,8 +264,11 @@
         </article>
         <article id="forum-peas" class="activity" aria-labelledby="forum-peas-title">
           <h4 id="forum-peas-title">PEAS for Agents</h4>
+          <p class="item-date"><time datetime="2026-10-16">October 16, 2026</time></p>
           <p>For this activity, I applied the PEAS framework to the conceptual design of an autonomous fleet of robotic coffee harvesters.</p>
           <p>The proposed system considered harvesting efficiency, fruit quality, energy consumption, and operational safety. I identified the characteristics of its operating environment and the sensors and actuators required for navigation, perception, and harvesting.</p>
+          <p><strong>Peer feedback.</strong> Three classmates suggested a communication layer between the robots: sharing ripeness maps, harvested areas, obstacles, and battery levels so the fleet avoids scanning the same sectors twice, and letting another robot take over a task when one needs to recharge. Another suggestion was to rely more on LiDAR and cameras where GPS signals are weak, which is common on mountain farms. I found these suggestions very valuable, and they adjusted my approach. My design treated coordination mainly as collision avoidance, with each robot deciding from its own sensors. Their feedback showed that in a multi-agent system, shared information is what reduces wasted movement and energy across the whole fleet.</p>
+          <p><strong>Design considerations.</strong> The system was meant to reduce labor dependency and harvest time, but that goal has a social cost: on farms that rely on seasonal workers, automation could replace their income, so a realistic deployment would need to consider who operates and maintains the fleet. Its main environmental and safety constraints are energy use and hillside terrain, which is why the performance measures include battery life and collision avoidance. This remained a conceptual design; none of these tradeoffs were tested.</p>
           <p>This exercise helped me understand that intelligent agent design begins with defining the objectives and operating conditions of a system. Selecting an algorithm is only one part of the design process.</p>
           <p class="evidence">
             <strong>Supporting evidence:</strong>
@@ -251,7 +278,8 @@
         <h3 id="essays">Essays</h3>
         <article id="essay-generative-ai" class="activity" aria-labelledby="essay-generative-ai-title">
           <h4 id="essay-generative-ai-title">Is Generative AI a New Technological Revolution?</h4>
-          <p>In this individual essay, I examined whether generative AI could be considered a technological revolution from the perspective of access to knowledge. Using historical analysis from Max Roser and findings from the Stanford AI Index, I compared generative AI with previous technological developments, particularly the Internet.</p>
+          <p class="item-date"><time datetime="2026-10-05">October 5, 2026</time></p>
+          <p>In this individual essay, I examined whether generative AI could be considered a technological revolution from the perspective of access to knowledge. Using historical analysis from Max Roser and a Stanford HAI summary of the AI Index, I compared generative AI with previous technological developments, particularly the Internet.</p>
           <p>Initially, I considered generative AI a technological revolution. However, after reviewing the assigned literature and considering opposing arguments, I recognized that rapid adoption does not necessarily demonstrate positive social impact.</p>
           <p>I concluded that generative AI has the potential to become a technological revolution, although additional evidence is needed to understand its long-term consequences.</p>
           <p>This activity strengthened my ability to develop arguments, distinguish evidence from interpretation, and reconsider my conclusions without disregarding valid aspects of my initial position.</p>
@@ -262,9 +290,10 @@
         </article>
         <article id="essay-real-intelligence" class="activity" aria-labelledby="essay-real-intelligence-title">
           <h4 id="essay-real-intelligence-title">Is Artificial Intelligence Real Intelligence Made by Humans?</h4>
+          <p class="item-date"><time datetime="2026-11-13">November 13, 2026</time></p>
           <p>In this group essay, we examined whether artificial systems can possess genuine intelligence or merely reproduce behaviors associated with it. To explore this question, we reviewed literature from artificial intelligence, philosophy, and comparative neuroscience.</p>
           <p>Our team developed arguments supporting and questioning the possibility of genuine artificial intelligence. We concluded that biological origin is not necessarily a requirement for intelligence, although successful performance alone is insufficient to establish understanding or general intelligence.</p>
-          <p>This activity helped me distinguish intelligence from concepts such as consciousness and understanding. It also strengthened my ability to evaluate scientific arguments, consider opposing perspectives, and recognize when the available evidence does not support a definitive conclusion.</p>
+          <p>In the debate, I was part of the subgroup arguing that current AI is not genuine intelligence. We began by describing neural networks as systems that only repeat surface statistics. Li et al. showed that a sequence model trained on Othello moves formed an internal representation of the board, and that intervening on it changed the model's predictions. After discussing this study, we dropped that description, while maintaining that a representation of a bounded game does not demonstrate understanding or consciousness. Bender et al. similarly warn against equating benchmark success with human-like competence. The experience taught me to match the strength of a claim to the strength of its evidence.</p>
           <p class="evidence">
             <strong>Supporting evidence:</strong>
             <a href="evidence/essays/ICOM5015_TeamF_AI_Intelligence_Essay.pdf">Group Essay</a> <span aria-hidden="true">|</span>
@@ -276,44 +305,60 @@
           <h4 id="presentation-dominoes-title">Monte Carlo Simulation for Team-Based Dominoes</h4>
           <p>As part of our adversarial AI assignment, our team prepared a technical report and video presentation explaining the development and evaluation of our Monte Carlo dominoes agent.</p>
           <p>We presented the challenges associated with imperfect information, the reasoning behind our selected approach, and the results obtained from comparing the agent against simpler strategies. We also discussed the limitations of our implementation.</p>
-          <p>This experience helped me improve my ability to communicate complex AI concepts, justify engineering decisions, and explain experimental findings in a clear and accessible manner.</p>
+          <p>I presented the videos for all five programming assignments together with my teammates. In the dominoes presentation, each slide title states the main finding of that slide, so the audience could follow the argument from the titles alone. We explained why exact search was impractical before introducing Monte Carlo simulation, and showed the agent's decision process as a short sequence of steps instead of code. To explain why every deal was played from both seats, we used duplicate bridge as an analogy. The closing slide separated findings, limits, and next steps.</p>
           <p class="evidence">
             <strong>Supporting evidence:</strong>
             <a href="evidence/programming/04-adversarial-search/Group%20F%20Adversarial%20AI%20in%20Games.pdf">Technical Report</a> <span aria-hidden="true">|</span>
             <a href="https://youtu.be/-_enSIVKM9Y">Video Presentation</a>
           </p>
         </article>
+        <h3 id="references">References</h3>
+        <ol class="references">
+          <li>R. J. Sternberg, "Intelligence," <em>Dialogues in Clinical Neuroscience</em>, vol. 14, no. 1, pp. 19–27, 2012, doi: 10.31887/DCNS.2012.14.1/rsternberg.</li>
+          <li>A. O. Savi, M. Marsman, H. L. J. van der Maas, and G. K. J. Maris, "The wiring of intelligence," <em>Perspectives on Psychological Science</em>, vol. 14, no. 6, pp. 1034–1061, 2019, doi: 10.1177/1745691619866447.</li>
+          <li>M. Roser, "Technology over the long run: Zoom out to see how dramatically the world can change within a lifetime," <em>Our World in Data</em>, Feb. 22, 2023. [Online]. Available: https://ourworldindata.org/technology-long-run</li>
+          <li>S. Lynch, "Inside the AI Index: 12 takeaways from the 2026 report," <em>Stanford HAI</em>, Apr. 13, 2026.</li>
+          <li>K. Li, A. K. Hopkins, D. Bau, F. Viégas, H. Pfister, and M. Wattenberg, "Emergent world representations: Exploring a sequence model trained on a synthetic task," in <em>Proc. 11th Int. Conf. Learning Representations (ICLR)</em>, 2023.</li>
+          <li>E. M. Bender, T. Gebru, A. McMillan-Major, and S. Shmitchell, "On the dangers of stochastic parrots: Can language models be too big?," in <em>Proc. 2021 ACM Conf. Fairness, Accountability, and Transparency</em>, 2021, pp. 610–623, doi: 10.1145/3442188.3445922.</li>
+        </ol>
+        <p>The complete reference lists for each assignment are in the linked reports and essays.</p>
       </section>
 
       <section id="gen-ai" aria-labelledby="gen-ai-title">
         <h2 id="gen-ai-title">Learning with Generative AI</h2>
-        <p>One of the most valuable experiences throughout this course was developing a more effective and responsible approach to using generative AI.</p>
         <p>The course encouraged me to use AI as a tutor, technical assistant, and partner in critical thinking rather than as a replacement for independent reasoning. Through these interactions, I learned to ask more specific questions, challenge assumptions, and explore alternative approaches to a problem.</p>
-        <p>In several assignments, AI introduced perspectives that I had not initially considered, allowing me to improve my analysis and reconsider some of my hypotheses. However, this process also worked in the opposite direction. By questioning its responses, presenting additional evidence, and explaining my own reasoning, I was often able to guide the AI toward more appropriate explanations or solutions.</p>
         <p>An example of this occurred while writing my <a href="#essay-generative-ai">essay on whether generative AI represents a technological revolution</a>. On October 4, 2026, I used ChatGPT to review my argument and develop a counterargument. It challenged my initial position by questioning whether rapid adoption was sufficient evidence of a technological revolution.</p>
         <p>After reviewing the assigned literature, I accepted the distinction between adoption and social impact but maintained my argument that generative AI has the potential to become a revolution.</p>
-        <p>These experiences taught me that effective use of AI requires active participation, independent judgment, and verification. Its value comes not only from the answers it provides but also from its ability to encourage deeper analysis and expose weaknesses in our reasoning.</p>
-        <p>Throughout the semester, ChatGPT and Claude also supported conceptual learning, programming, experimental review, and technical writing. Their specific contributions are described in the corresponding assignments. We evaluated our technical work through implementation tests, experimental results, and independent analysis.</p>
+        <p>In the programming assignments, ChatGPT and Claude supported programming, experimental review, and technical writing. The cases below show where we accepted, refined, or rejected their outputs after testing them:</p>
+        <ul>
+          <li><strong>Python performance (ChatGPT, GPT-6, October 7, 2026):</strong> the tool supported the claim that NumPy's advantage grows with workload. Our measurements confirmed it for matrix multiplication and refuted it for vectors.</li>
+          <li><strong>Classical search (Claude Sonnet 5.5, November 2026):</strong> we confirmed the suggested state counts for Problem 3.9 against our implementation. We refined a suggestion that checking a segment's midpoint was enough to test visibility, after a counterexample with a small polygon broke it. We rejected a cited figure about human performance on the river crossing because we could not verify it in a primary source.</li>
+          <li><strong>Local search, adversarial search, constraint satisfaction, and group essay (Claude, ChatGPT):</strong> used for grammar, formatting, code syntax, debugging, and reviewing code logic. Experiments, analysis, and conclusions were done by the team, as each report's disclosure states.</li>
+        </ul>
+        <p>Across these cases, the tools were most useful when I treated their answers as claims to test rather than conclusions.</p>
         <h3 id="ai-use-disclosure">Portfolio AI Use Disclosure</h3>
-        <p>On December 12, 2026, ChatGPT (OpenAI, GPT-6.2) was used to assist with organizing the portfolio, drafting and refining reflections based on my experiences, and reviewing compliance with the course requirements. Claude Code (Anthropic) was used to assist with website development, content integration, and formatting.</p>
+        <p>On December 12, 2026, ChatGPT (OpenAI, GPT-6.2) was used to assist with organizing the portfolio, drafting and refining reflections based on my experiences, and reviewing compliance with the course requirements. On December 14, 2026, Claude (Anthropic) was used to review the portfolio against the rubric and help rewrite my ideas, and ChatGPT and Gemini (Google) were used to check for errors. Claude Code was used for website development and formatting. I verified every figure and statement against my original reports, notebooks, and essays.</p>
       </section>
 
       <section id="lessons" aria-labelledby="lessons-title">
         <h2 id="lessons-title">Lessons Learned</h2>
         <p>One of the most important lessons I learned throughout this course is that solving a computational problem effectively begins with understanding and representing it correctly. The classical search and constraint satisfaction assignments demonstrated how an appropriate problem representation can simplify the search process and reduce computational effort.</p>
         <p>I also learned the importance of selecting meaningful evaluation criteria. During the local search assignment, we observed that some algorithms appeared computationally efficient because they terminated without finding a solution. This experience taught me that performance metrics must be interpreted within the context of the problem and its objectives.</p>
-        <p>Another valuable lesson was recognizing that experimental results do not always support initial assumptions. In our Python performance assignment, for example, NumPy's performance advantage did not increase consistently with vector size. Additional experiments helped us better understand the factors influencing its performance.</p>
+        <p>Another lesson came from a failed prediction. In the Python performance assignment, we expected NumPy's advantage to keep growing with problem size, and a Gen AI tool supported that expectation. Our measurements contradicted it for vectors. Instead of discarding the result, we ran an additional experiment that preallocated the output array and found that memory allocation, not the language itself, explained the decline. A contradicted hypothesis turned out to be the most informative result of the assignment.</p>
+        <p>Instructor feedback on our group essay pointed out a gap: we did not address agency, the capacity of a system to initiate actions by itself, and our synthesis stayed close to the arguments we started with. Agency would have strengthened my own subgroup's position, because it is a more testable difference between current AI and living agents than consciousness. If I wrote the essay again, I would treat agency as a separate argument and examine whether tool-using agents that plan their own steps actually challenge it.</p>
         <p>The adversarial AI assignment was particularly challenging because of the decisions involved in selecting the game, evaluating alternative techniques, designing the agent, and interpreting the results. Although our Monte Carlo agent improved team performance, limitations remained in its ability to coordinate with its partner and model the behavior of other players.</p>
         <p>If I were to approach these projects again, I would dedicate more time to evaluating design alternatives, identifying limitations, and defining evaluation criteria before beginning implementation. I would also consider additional experiments to determine whether the results remain consistent under different conditions.</p>
-        <p>Beyond the technical knowledge, these assignments allowed me to strengthen my leadership, teamwork, critical thinking, and technical communication skills.</p>
       </section>
 
       <section id="outlook" aria-labelledby="outlook-title">
         <h2 id="outlook-title">Professional Outlook</h2>
-        <p>This course strengthened my interest in artificial intelligence, particularly in the development and integration of intelligent agents to improve existing processes.</p>
-        <p>Moving forward, I would like to expand my knowledge of agent architectures, large language models, and how these technologies can be integrated with existing software systems. I am particularly interested in exploring how intelligent agents can interact with external tools, automate tasks, and support decision making.</p>
-        <p>One of my goals is to develop an intelligent agent that addresses a practical problem and evaluate its effectiveness using criteria such as accuracy, reliability, and computational efficiency.</p>
-        <p>I plan to continue developing these skills through independent projects, research literature, and technical documentation while applying the engineering principles and critical thinking skills acquired throughout this course.</p>
+        <p>This course strengthened my interest in a specific path within artificial intelligence: applied AI engineering, focused on integrating intelligent agents and large language models into existing software systems to improve real processes.</p>
+        <p>This path connects with my current work as a software developer, where my team looks for ways to integrate AI into existing processes. The course gave me a way to approach these opportunities as engineering problems: defining the problem and its objectives before choosing a technique, comparing alternatives, and evaluating results with clear criteria.</p>
+        <p><strong>Learning goals</strong></p>
+        <ul>
+          <li><strong>Apply AI to a real process at work.</strong> By May 2027, I will identify one process in my current projects that could benefit from AI, define its requirements and constraints, design a solution, and evaluate it against the existing process using accuracy, time saved, reliability, and cost. <em>Progress check:</em> a documented comparison between the original process and the AI-supported version, including failure cases and limitations.</li>
+          <li><strong>Read current AI research.</strong> I will read one academic article per month on intelligent agents and LLM-based systems, focusing on how these systems plan and initiate actions. <em>Progress check:</em> a short written summary of each article identifying its central claim, its supporting evidence, and its limitations.</li>
+        </ul>
       </section>
 
       <section id="abet" aria-labelledby="abet-title">
@@ -321,7 +366,7 @@
         <h3 id="co1">CO1 / SO1 — Engineering Problem Solving</h3>
         <p>Throughout the course, I developed a stronger understanding of how artificial intelligence techniques can be applied to computational problems.</p>
         <p>The <a href="#project-search">classical search assignment</a> helped me understand how state representation and heuristic information influence search efficiency and solution quality. The <a href="#project-optimization">local search assignment</a> allowed me to examine the trade-off between computational effort and the probability of reaching a solution. In the <a href="#project-constraints">constraint satisfaction assignment</a>, I observed how different representations of the same problem can significantly influence computational performance.</p>
-        <p>These experiences strengthened my ability to formulate computational problems, compare alternative techniques, and evaluate solutions based on experimental evidence. I would like to continue developing these competencies by applying AI techniques to larger and more complex problems.</p>
+        <p>These experiences strengthened my ability to formulate computational problems, compare alternative techniques, and evaluate solutions with experimental evidence. My artifacts focus on search and constraint satisfaction; topics such as logic and learning were studied in class but are not represented by a separate artifact.</p>
         <h3 id="co2">CO2 / SO2 — Engineering Design</h3>
         <p>The <a href="#forum-peas">PEAS forum</a> introduced me to the process of defining the objectives, environment, sensors, and actuators of an intelligent agent. Designing a conceptual robotic coffee harvesting system allowed me to consider functional requirements, operational safety, and energy consumption.</p>
         <p>I later applied agent design principles through our <a href="#project-dominoes">Monte Carlo dominoes project</a>. We evaluated alternative AI techniques, considered computational constraints, implemented an agent, and measured its performance against reference strategies.</p>
@@ -329,11 +374,19 @@
         <h3 id="co3">CO3 / SO7 — Acquiring and Applying New Knowledge</h3>
         <p>The <a href="#forum-contributions">intelligence forums</a> and <a href="#essays">essays</a> strengthened my ability to acquire knowledge through scientific literature and incorporate it into my reasoning.</p>
         <p>Reviewing the perspectives of <a href="#forum-what-is-intelligence">Sternberg and Savi et al.</a> broadened my understanding of intelligence beyond my initial definition. Similarly, reviewing historical and contemporary evidence for my <a href="#essay-generative-ai">generative AI essay</a> encouraged me to reconsider whether rapid adoption was sufficient to characterize a technological revolution.</p>
-        <p>These activities demonstrated the importance of evaluating new information, recognizing the limitations of existing evidence, and revising conclusions when appropriate. I intend to continue applying this approach when learning about emerging AI technologies and research.</p>
+        <p>These activities demonstrated the importance of evaluating new information, recognizing the limitations of existing evidence, and revising conclusions when appropriate.</p>
         <h3 id="co4">CO4 / SO3 — Effective Communication</h3>
-        <p>The <a href="#programming-assignments">programming assignments</a> provided opportunities to develop technical writing and communication skills. As the leader of Group F, I helped organize our technical reports and ensure that our objectives, methodology, results, and conclusions were communicated clearly.</p>
+        <p>The <a href="#programming-assignments">programming assignments</a> provided opportunities to develop technical writing and communication skills. With a leading role in Group F, I helped organize our technical reports and ensure that our objectives, methodology, results, and conclusions were communicated clearly.</p>
         <p>The <a href="#project-dominoes">Monte Carlo project</a> also provided an opportunity to communicate complex AI concepts through a <a href="#technical-presentation">technical report and video presentation</a>. Explaining our approach required presenting the characteristics of the problem, justifying our design decisions, and communicating the results and limitations of the agent.</p>
         <p>These activities strengthened my ability to communicate technical information through written and oral formats. They also reinforced the importance of adapting explanations to the audience and supporting technical conclusions with evidence.</p>
+        <h3 id="optional-outcomes">Additional Outcomes</h3>
+        <p>The following outcomes are not mapped to the course outcomes, but my work provides evidence for them.</p>
+        <h4 id="so6">SO6: Experimentation and Engineering Judgment</h4>
+        <p>Three assignments were designed as experiments rather than single implementations. In the <a href="#project-performance">Python performance</a> assignment, we recorded predictions before measuring and ran an additional experiment when a prediction failed. In <a href="#project-optimization">local search</a>, the 250 instances per problem were selected by exact optimal cost so that difficulty was controlled. In the <a href="#project-dominoes">dominoes</a> project, every matchup was played with identical deals from both seats, and a sample size study set the agent's computation budget. My main limitation is scale: each experiment covered a small set of problems, so the conclusions may not hold for larger or different instances.</p>
+        <h4 id="so5">SO5: Teamwork</h4>
+        <p>I took a leading role in Group F, designing the approach for each assignment and dividing the work so each member owned a defined part, as the <a href="#project-search">classical search</a> collaboration statement shows. The team reviewed the details and wrote the reports together, and I gave the final review before submission. Something I would improve is documenting each member's contribution in every report, not only in some of them.</p>
+        <h4 id="so4">SO4: Ethics and Professional Responsibility</h4>
+        <p>We tested Gen AI outputs before using them and rejected a cited figure we could not verify in a primary source. In this portfolio, student IDs and emails are removed from the published reports, and classmates' forum comments are summarized without their names.</p>
         <p>Although these activities demonstrate my development toward the course outcomes, I recognize the importance of continuing to strengthen these competencies through more advanced projects and practical experiences.</p>
       </section>
     </main>
